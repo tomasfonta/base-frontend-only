@@ -1,0 +1,9 @@
+@layer base {
+  button,
+  [role="button"],
+  a,
+  label,
+  select {
+    cursor: pointer;
+  }
+}

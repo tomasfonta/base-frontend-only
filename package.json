@@ -1,0 +1,20 @@
+{
+  "name": "base-front",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "install:prod": "pnpm install --frozen-lockfile"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "prettier": "^3.5.3",
+    "turbo": "^2.5.4"
+  },
+  "packageManager": "pnpm@10.11.0",
+  "engines": {
+    "node": ">=20"
+  }
+}

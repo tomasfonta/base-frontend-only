@@ -1,0 +1,10 @@
+{
+  "extends": "@base-front/typescript-config/react.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@base-front/ui/src/*": ["./src/*"]
+    }
+  },
+  "include": ["src"]
+}
