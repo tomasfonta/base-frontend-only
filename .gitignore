@@ -35,8 +35,6 @@ pnpm-debug.log*
 
 # Commands (tracked individually)
 .claude/commands/*
-!.claude/commands/_ship-worker.md
-!.claude/commands/ship-issues.md
 
 # Skills (tracked individually) — a skill is ignored by default so you can drop
 # one in, test it locally, and only share it with the team by adding a `!` line
@@ -44,40 +42,22 @@ pnpm-debug.log*
 .claude/skills/*
 
 # Symlinks to the standard mattpocock skills (targets live in .agents/skills/)
-!.claude/skills/ask-matt
 !.claude/skills/codebase-design
 !.claude/skills/diagnosing-bugs
 !.claude/skills/domain-modeling
-!.claude/skills/grill-me
-!.claude/skills/grill-with-docs
-!.claude/skills/grilling
 !.claude/skills/handoff
-!.claude/skills/implement
-!.claude/skills/improve-codebase-architecture
 !.claude/skills/prototype
 !.claude/skills/request-refactor-plan
 !.claude/skills/resolving-merge-conflicts
 !.claude/skills/review
-!.claude/skills/setup-matt-pocock-skills
 !.claude/skills/shadcn
-!.claude/skills/tdd
 !.claude/skills/teach
-!.claude/skills/to-issues
-!.claude/skills/to-prd
 !.claude/skills/triage
 !.claude/skills/vercel-composition-patterns
 !.claude/skills/vercel-react-best-practices
 !.claude/skills/writing-great-skills
 
 # Custom (tomasfonta) skill subset — flattened, tf- prefixed (invoked as /tf-*)
-!.claude/skills/tf-grill-me
-!.claude/skills/tf-grill-me-with-docs
-!.claude/skills/tf-improve-codebase-architecture
-!.claude/skills/tf-ship-issues-skill
-!.claude/skills/tf-tdd
-!.claude/skills/tf-to-issues
-!.claude/skills/tf-to-pr
-!.claude/skills/tf-to-prd
 
 .context/
 *.suo
